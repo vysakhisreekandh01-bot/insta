@@ -1,0 +1,8 @@
+
+{
+  "name": "InstaGem - AI Powered Social",
+  "description": "A modern, responsive social media platform inspired by Instagram, featuring AI-powered caption generation and a seamless user experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
